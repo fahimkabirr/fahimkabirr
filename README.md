@@ -23,6 +23,7 @@ I manage a 25-person team that handles roughly 30–45 projects a month.
 - [Google Ads Audit Toolkit](https://github.com/fahimkabirr/google-ads-audit-toolkit) — the checklist I use to find wasted spend, broken tracking and the fastest wins
 - [Offline Conversion Import Template](https://github.com/fahimkabirr/offline-conversion-import-template) — GCLID capture → CRM → Google Ads, so bidding optimizes for closed revenue
 - [SEO Audit Toolkit](https://github.com/fahimkabirr/seo-audit-toolkit) — technical SEO checklist, keyword mapping template, schema examples and AI search visibility
+- [Social Media Content Toolkit](https://github.com/fahimkabirr/social-media-content-toolkit) — content pillars, hooks, 30-day calendar and reporting that ties posts to leads
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/fahim-kabirr/) · [X](https://twitter.com/fahimkabirr)
